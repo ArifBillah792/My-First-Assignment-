@@ -118,7 +118,7 @@
     border-radius: 8px;
 }
 
-.card img{
+.card img {
     width: 100%;
     display: block;
 }
@@ -130,15 +130,15 @@
     padding: 20px;
 }
 
-.card-content small{
+.card-content small {
     color: rgb(100, 43, 3);
 }
 
-.card-content h3{
+.card-content h3 {
     margin: 10px 0;
 }
 
-.card-content p{
+.card-content p {
     color: gray;
 }
 
@@ -151,7 +151,7 @@
     padding: 80px;
 }
 
-.pricing h2{
+.pricing h2 {
     text-align: center;
     font-size: 42px;
 }
@@ -160,7 +160,7 @@
 
 /* subtitle */
 
-.subtitle{
+.subtitle {
     text-align: center;
     color: gray;
     margin: 10px 50px;
@@ -168,43 +168,43 @@
 
 /* pricing-container */
 
-.pricing-container{
+.pricing-container {
     display: flex;
     justify-content: center;
-    gap: 25px ;
+    gap: 25px;
 }
 
 /* price-card */
 
-.price-card{
+.price-card {
     width: 300px;
     padding: 25px;
-    border: 1px solid #d3c9c9 ;
+    border: 1px solid #d3c9c9;
     border-radius: 10px;
 }
 
 .price-card.active h3,
 .price-card.active h5,
 .price-card.active small,
-.price-card.active li{
+.price-card.active li {
     color: white;
 }
 
-.active{
+.active {
     background-color: #132235;
 }
 
-.price-card h3{
+.price-card h3 {
     font-size: 40px;
     margin: 10px 0;
 }
 
-.price-card ul{
+.price-card ul {
     margin: 25px 0;
     padding-left: 20px;
 }
 
-.price-card li{
+.price-card li {
     margin-bottom: 10px;
 }
 
@@ -213,7 +213,7 @@
 
 /* btn-outline */
 
-.btn-outline{
+.btn-outline {
     width: 100%;
     padding: 10px;
 
@@ -225,6 +225,95 @@
     cursor: pointer;
 }
 
-.price-btn{
+.price-btn {
     width: 100%;
+}
+
+/* Event Schedule style */
+
+/* Section */
+
+
+.schedule {
+    padding: 80px;
+    background-color: #f8f9fc;
+}
+
+.schedule h2 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.schedule-description {
+    text-align: center;
+    color: #666;
+    font-size: 18px;
+    margin-bottom: 50px;
+}
+
+.schedule-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.schedule-card {
+    width: 300px;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+}
+
+.schedule-card h3 {
+    text-align: center;
+    color: #2563eb;
+    margin-bottom: 25px;
+}
+
+.event {
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.event:last-child {
+    border-bottom: none;
+}
+
+.event h4 {
+    color: #2563eb;
+    margin-bottom: 5px;
+}
+
+.event p {
+    color: #444;
+}
+
+/* Footer Style  */
+
+.footer {
+    background-color: rgb(114, 51, 6) ;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 80px;
+    margin-bottom: 5px;
+
+}
+
+.footer p{
+    font-size: 14px;
+}
+
+.footer-links{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    font-size: 14px;
+}
+
+.footer-links li{
+    cursor: pointer;
 }
